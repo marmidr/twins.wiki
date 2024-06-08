@@ -4,6 +4,6 @@ Plan pracy w celu poznania platformy STM32H7 oraz zrobienia na nią portu biblio
 
 ## Moduł DISCO
 
-[ ] Wgrać skompilowane demo
-[ ] Przejrzeć przykłady, skompilować
+- [ ] Wgrać skompilowane demo
+- [ ] Przejrzeć przykłady, skompilować
 
